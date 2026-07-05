@@ -1,0 +1,9 @@
+==================================================
+TIMESTAMP: 2026-06-23 05:36:42
+TO: test@verify.com
+FROM: Pet Care Hub <no-reply@petcarehub.com>
+SUBJECT: Automated Verification Test
+--------------------------------------------------
+<h2>Verification Successful</h2><p>This is a local logging fallback test.</p>
+==================================================
+

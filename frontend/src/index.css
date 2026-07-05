@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@theme {
+  --color-hospital-50: #f0fdfa;
+  --color-hospital-100: #ccfbf1;
+  --color-hospital-200: #99f6e4;
+  --color-hospital-300: #5eead4;
+  --color-hospital-400: #2dd4bf;
+  --color-hospital-500: #14b8a6;
+  --color-hospital-600: #0d9488;
+  --color-hospital-700: #0f766e;
+  --color-hospital-800: #115e59;
+  --color-hospital-900: #134e4a;
+  
+  --color-navy-50: #f8fafc;
+  --color-navy-100: #f1f5f9;
+  --color-navy-800: #1e293b;
+  --color-navy-900: #0f172a;
+  
+  /* Brand-specific styling matching design */
+  --color-brand-olive: #1A3B32;
+  --color-brand-olive-hover: #122923;
+  --color-brand-stats-green: #24463A;
+  --color-brand-cream: #FDFBF7;
+  --color-brand-cream-darker: #FAF7F2;
+  --color-brand-light-green: #EAF1ED;
+  --color-brand-light-green-hover: #DCE8E3;
+  --color-accent-coral: #FF5A5F;
+  --color-accent-coral-hover: #E04E53;
+  
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', 'Inter', sans-serif;
+}
+
+body {
+  @apply bg-brand-cream text-slate-900 transition-colors duration-200 antialiased font-sans;
+}
+
+/* Dark mode global overrides */
+.dark body {
+  @apply bg-slate-900 text-slate-100;
+}
+
+/* Premium Glassmorphism classes */
+.glass {
+  @apply bg-white/75 backdrop-blur-md border border-white/20;
+}
+
+.dark .glass {
+  @apply bg-slate-900/75 backdrop-blur-md border border-slate-800/50;
+}
+
+.card-hover {
+  @apply transition-all duration-300 hover:shadow-xl hover:-translate-y-1;
+}
+
+/* Custom Scrollbar for dashboards */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 rounded-full dark:bg-slate-700;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-400 dark:bg-slate-600;
+}
