@@ -49,6 +49,7 @@ function handleGetEmergencies() {
 function handleGetEmergency($alertId) {
     global $currentUser;
     $db = getDBConnection();
+    //This
     
     $sql = "SELECT e.*, p.name as pet_name, p.species, p.breed,
             u_owner.email as owner_email, u_owner.first_name as owner_first_name, u_owner.last_name as owner_last_name,
